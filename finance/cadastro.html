@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="
+    https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.all.min.js
+    "></script>
+    <link href="
+    https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.min.css
+    " rel="stylesheet">
+
+</head>
+
+<body class=" bg-green-300  min-h-screen  flex flex-col items-center justify-center ">
+
+    <div class="bg-white p-6 rounded shadow-xl/20 w-60 mb-8 ">
+        <img src="./assets/logo-top.png" alt="logo" class="w-50 justify-center ">
+    </div>
+
+    <form
+        class="flex flex-col item-center justify-center bg-green-400 border-2 border-indigo-100 rounded-lg p-8 gap-4 ">
+
+        <img src="./assets/logocad.svg" alt="" class="h-24">
+
+        <div class="flex flex-col item-centar justify-center">
+
+
+            <input type="text" placeholder="Digite seu nome" id="nome" class="border p-2 w-full mb-2" autofocu>
+
+            <input type="email" placeholder="Digite seu email" id="email" class="border p-2 w-full mb-2" autofocu>
+
+            <input type="password" placeholder="Digite sua senha" id="senha" class="border p-2 items-center mb-2 ">
+        </div>
+
+        <button class="text-white" id="btnCadastrar">Cadastrar</button>
+        <a href="index.html" class="block text-center mt-1 text-sm text-white ">Ja possui uma conta?</a>
+    </form>
+
+</body>
+
+</html>
